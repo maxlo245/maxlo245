@@ -38,13 +38,13 @@
 
 ---
 
-## 🧠 About
+## About
 
 > I build practical software, useful web experiences and polished video edits.
 
 I'm a web developer and video editor focused on clean interfaces, reliable systems and finished results. My work spans local AI applications, desktop tools, Discord automation, modern front-end interfaces and video editing.
 
-## 🎯 What I Do
+## What I Do
 
 | Domain | What I do |
 | :--- | :--- |
@@ -52,7 +52,7 @@ I'm a web developer and video editor focused on clean interfaces, reliable syste
 | **Video Editing** | Short-form and long-form edits, pacing, sound, color grading and finishing. |
 | **Open Source & Automation** | Local AI tools, desktop utilities, Discord bots and developer experiments. |
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=020403" alt="JavaScript" />
@@ -67,7 +67,7 @@ I'm a web developer and video editor focused on clean interfaces, reliable syste
   <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML" />
 </p>
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | Description |
 | --- | --- |
@@ -75,7 +75,7 @@ I'm a web developer and video editor focused on clean interfaces, reliable syste
 | [AI Video Upscaler 4K](https://github.com/maxlo245/ai-video-upscaler-4k) | Windows desktop application for local AI video upscaling up to 4K with Real-ESRGAN. |
 | [Metal & Rock Discord Bot](https://github.com/maxlo245/bot-discord-rock-metal) | Discord bot that monitors music feeds and publishes curated updates. |
 
-## 🎬 Video Editing
+## Video Editing
 
 <p align="center">
   <a href="https://matrix-portfolio-ashen.vercel.app/video.html">
@@ -94,7 +94,7 @@ I edit short-form and long-form videos with a focus on pacing, rhythm, sound, co
   </a>
 </p>
 
-## 📊 GitHub Activity
+## GitHub Activity
 
 <div align="center">
   <img
@@ -109,7 +109,7 @@ I edit short-form and long-form videos with a focus on pacing, rhythm, sound, co
   />
 </div>
 
-## 🔗 Connect
+## Connect
 
 <p align="center">
   <a href="https://guns.lol/maxlo24">
@@ -159,7 +159,7 @@ I edit short-form and long-form videos with a focus on pacing, rhythm, sound, co
   </a>
 </p>
 
-## 📬 Contact
+## Contact
 
 For project inquiries, collaboration, or general questions:
 
