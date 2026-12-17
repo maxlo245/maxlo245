@@ -94,21 +94,6 @@ I edit short-form and long-form videos with a focus on pacing, rhythm, sound, co
   </a>
 </p>
 
-## GitHub Activity
-
-<div align="center">
-  <img
-    height="180em"
-    src="https://github-readme-stats.vercel.app/api?username=maxlo245&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF7F&icon_color=00FF7F&text_color=C9D1D9"
-    alt="GitHub stats for maxlo245"
-  />
-  <img
-    height="180em"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=maxlo245&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF7F&text_color=C9D1D9"
-    alt="Top languages used by maxlo245"
-  />
-</div>
-
 ## Connect
 
 <p align="center">
