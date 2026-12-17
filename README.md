@@ -1,16 +1,34 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**maxlo245/maxlo245** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<a href="https://matrix-portfolio-ashen.vercel.app/">
+  <img
+    src="https://matrix-portfolio-ashen.vercel.app/og-image.jpg"
+    alt="Portfolio de maxlo245 — Matrix × Y2K"
+    width="100%"
+  />
+</a>
 
-Here are some ideas to get you started:
+# maxlo245
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Développeur web · projets open source · outils & expérimentations**
+
+[**Ouvrir le portfolio →**](https://matrix-portfolio-ashen.vercel.app/)
+&nbsp;·&nbsp;
+[Dépôts](https://github.com/maxlo245?tab=repositories)
+&nbsp;·&nbsp;
+[Contact](https://matrix-portfolio-ashen.vercel.app/contact.html)
+
+</div>
+
+---
+
+### À propos
+
+Je conçois des outils locaux, des expériences web et des automatisations. Les projets, les
+langages et les contributions sont présentés sur [mon portfolio](https://matrix-portfolio-ashen.vercel.app/).
+
+### Liens
+
+- Portfolio : https://matrix-portfolio-ashen.vercel.app/
+- GitHub : https://github.com/maxlo245
+- Contact : https://matrix-portfolio-ashen.vercel.app/contact.html
