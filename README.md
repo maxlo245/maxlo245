@@ -10,9 +10,11 @@
 
 # maxlo245
 
-**Web Developer · Open Source Builder**
+**Web Developer · Video Editor · Open Source Builder**
 
 [**Portfolio**](https://matrix-portfolio-ashen.vercel.app/)
+&nbsp;·&nbsp;
+[**Video editing**](https://matrix-portfolio-ashen.vercel.app/video.html)
 &nbsp;·&nbsp;
 [**Repositories**](https://github.com/maxlo245?tab=repositories)
 &nbsp;·&nbsp;
@@ -26,7 +28,7 @@
 
 ## About
 
-I'm a web developer focused on building practical software and useful web experiences. My work spans local AI applications, desktop tools, Discord automation, and modern front-end interfaces.
+I'm a web developer and video editor focused on building practical software, useful web experiences, and polished video edits. My work spans local AI applications, desktop tools, Discord automation, modern front-end interfaces, and video editing.
 
 I care about clean interfaces, reliable systems, and projects that solve real problems.
 
@@ -35,6 +37,7 @@ I care about clean interfaces, reliable systems, and projects that solve real pr
 - Web development and interactive front-ends
 - Local AI tools and desktop applications
 - Automation, bots, and developer utilities
+- Video editing: pacing, sound, color grading and finishing
 - Open-source experiments and reusable components
 
 ## Featured Projects
@@ -50,6 +53,12 @@ I care about clean interfaces, reliable systems, and projects that solve real pr
 My portfolio presents selected projects, GitHub activity, and technical work in a Matrix × Y2K visual theme.
 
 **[Open the portfolio →](https://matrix-portfolio-ashen.vercel.app/)**
+
+## Video Editing
+
+I edit short-form and long-form videos with a focus on pacing, rhythm, sound and a clean final result.
+
+**[Open the video editing section →](https://matrix-portfolio-ashen.vercel.app/video.html)**
 
 ## Connect
 
