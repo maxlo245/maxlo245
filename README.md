@@ -16,6 +16,8 @@
 &nbsp;·&nbsp;
 [**Repositories**](https://github.com/maxlo245?tab=repositories)
 &nbsp;·&nbsp;
+[**Connect**](#connect)
+&nbsp;·&nbsp;
 [**Contact**](https://matrix-portfolio-ashen.vercel.app/contact.html)
 
 </div>
@@ -48,6 +50,28 @@ I care about clean interfaces, reliable systems, and projects that solve real pr
 My portfolio presents selected projects, GitHub activity, and technical work in a Matrix × Y2K visual theme.
 
 **[Open the portfolio →](https://matrix-portfolio-ashen.vercel.app/)**
+
+## Connect
+
+Find all my social links in one place on [guns.lol/maxlo24](https://guns.lol/maxlo24).
+
+| Platform | Profile |
+| --- | --- |
+| X / Twitter | [@Maxlo425](https://x.com/Maxlo425) |
+| Instagram | [@maxime_larnt](https://instagram.com/maxime_larnt) |
+| Twitch | [maxlo425](https://twitch.tv/maxlo425) |
+| Discord | [Join the server](https://discord.gg/RcdajSBECj) |
+| Steam | [Profile](https://steamcommunity.com/profiles/76561198397494437/) |
+| Roblox | [Profile](https://roblox.com/users/315112703/profile) |
+| GitLab | [maxlo245](https://gitlab.com/maxlo245) |
+| Spotify | [Listen](https://open.spotify.com/user/vj763nyyje953ae9bpf1hzg7e) |
+| SoundCloud | [maxlo24-69854](https://soundcloud.com/maxlo24-69854) |
+| Last.fm | [maxlo567](https://last.fm/user/maxlo567) |
+| Pinterest | [maximelaurent090](https://pinterest.com/maximelaurent090) |
+| Patreon | [Support](https://patreon.com/c/u66868989) |
+| Ko-fi | [maxlo24](https://ko-fi.com/maxlo24) |
+| Buy Me a Coffee | [maxlo245](https://buymeacoffee.com/maxlo245) |
+| All links | [guns.lol/maxlo24](https://guns.lol/maxlo24) |
 
 ## Contact
 
